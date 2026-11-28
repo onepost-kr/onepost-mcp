@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "onepost": {
+      "url": "https://1post.kr/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:ONEPOST_MCP_KEY}"
+      }
+    }
+  }
+}
