@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "kr.1post/mcp",
+  "name": "io.github.onepost-kr/onepost-mcp",
   "title": "OnePost",
   "description": "Draft and confirm OnePost social posts from Claude, ChatGPT, Cursor, and other MCP clients.",
   "version": "1.0.0",
